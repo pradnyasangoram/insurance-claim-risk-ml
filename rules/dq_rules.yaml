@@ -1,0 +1,15 @@
+# severity: critical stops the pipeline if rows still fail after cleaning;
+#           warning is reported only.
+rules:
+  - {id: DQ01, column: claim_id,        check: not_null, severity: critical}
+  - {id: DQ02, column: claim_id,        check: unique,   severity: critical}
+  - {id: DQ03, column: claim_amount,    check: between,  min: 0.01, max: 1000000, severity: critical}
+  - {id: DQ04, column: annual_premium,  check: between,  min: 1, max: 100000, severity: critical}
+  - {id: DQ05, column: customer_age,    check: not_null, severity: warning}
+  - {id: DQ06, column: customer_age,    check: between,  min: 16, max: 110, severity: critical}
+  - {id: DQ07, column: previous_claims, check: between,  min: 0, max: 50, severity: critical}
+  - {id: DQ08, column: accident_type,   check: in_set,   values: [collision, theft, fire, weather], severity: critical}
+  - {id: DQ09, column: has_witness,     check: in_set,   values: ["yes", "no"], severity: critical}
+  - {id: DQ10, column: accident_date,   check: on_or_after, other: policy_start_date, severity: critical}
+  - {id: DQ11, column: report_date,     check: on_or_after, other: accident_date, severity: critical}
+  - {id: DQ12, column: is_fraud,        check: in_set,   values: [0, 1], severity: critical}

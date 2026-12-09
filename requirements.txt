@@ -1,0 +1,12 @@
+pandas
+numpy
+scikit-learn
+xgboost
+mlflow
+fastapi
+uvicorn
+pydantic
+pyyaml
+joblib
+anthropic
+pytest

@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+data/
+models/
+reports/
+mlruns/
+mlflow.db
+.env.*
+*.joblib
+*.zip
+.pytest_cache/
