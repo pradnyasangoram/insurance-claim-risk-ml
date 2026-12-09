@@ -1,4 +1,4 @@
-# Project guide: running and understanding Claim Triage ML
+# Project guide: running and understanding Insurance-claim-risk-ml
 
 This guide shows how to run the whole pipeline from scratch, what each stage does, what results
 to expect, and how to fix the problems you are most likely to hit. It also records two follow-up
