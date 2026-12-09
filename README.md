@@ -6,13 +6,28 @@ It is not affiliated with any employer or insurer.
 
 Stages: data validation, training, model card, release approval, serving, drift monitoring.
 
+> 📘 **New here? Start with the [Project guide](docs/project_guide.md).** It walks through
+> setup and every stage step by step, with expected results and fixes for common errors.
+
 ## Documentation
 
-- [Project guide](docs/project_guide.md): step-by-step setup, every stage with expected results,
-  drift and retraining analysis, model improvement experiments, and troubleshooting.
-- [Model card](docs/model_card.md): intended use, data, metrics and limits of the promoted model.
+- **[Project guide](docs/project_guide.md):** step-by-step setup, every stage with expected
+  results, drift and retraining analysis, model improvement experiments, and troubleshooting.
+  Jump to:
+  - [Setup](docs/project_guide.md#2-setup) (including the macOS XGBoost fix)
+  - [Running the pipeline stages](docs/project_guide.md#3-stage-1-generate-data)
+  - [Using the scoring API](docs/project_guide.md#7-stage-5-serve-the-model-scoring-api)
+  - [How drift (PSI) is calculated](docs/project_guide.md#how-psi-is-calculated)
+  - [Retraining after drift](docs/project_guide.md#9-follow-up-retraining-after-drift)
+  - [Can the model be improved?](docs/project_guide.md#10-follow-up-can-the-model-be-improved)
+  - [Troubleshooting](docs/project_guide.md#11-troubleshooting)
+- **[Model card](docs/model_card.md):** intended use, data, metrics and limits of the promoted
+  model.
 
 ## Run
+
+Quick version below. For explanations, expected output and the free way to promote a model
+without an API key, see the [Project guide](docs/project_guide.md).
 
     python -m venv .venv
     source .venv/bin/activate        # Windows: .venv\Scripts\activate
